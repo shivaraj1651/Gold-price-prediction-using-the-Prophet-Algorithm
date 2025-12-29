@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom right, #f1f1f1, #ffffff);
+            margin: 0;
+            padding: 30px;
+            text-align: center;
+        }
+        .card {
+            background-color: white;
+            padding: 30px;
+            max-width: 700px;
+            margin: 20px auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #d4af37;
+        }
+        p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        img {
+            max-width: 100%;
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            background-color: #f2c94c;
+            border-radius: 8px;
+        }
+        a:hover {
+            background-color: #e0b93f;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>📈 Prediction Result</h2>
+        <p><strong>Date:</strong> {{ date }}</p>
+        <p><strong>Predicted Gold Price:</strong> ₹{{ prediction }}</p>
+        <hr>
+        <h3>📊 Gold Price Trend Over the Years</h3>
+        <img src="data:image/png;base64,{{ chart }}" alt="Gold Price Chart">
+        <br>
+        <a href="/">← Predict Another Date</a>
+    </div>
+</body>
+</html>
